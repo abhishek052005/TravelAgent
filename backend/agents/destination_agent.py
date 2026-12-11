@@ -90,5 +90,8 @@ def find_tourist_attractions(
 
 
 
-data = destination_agent(TravelState(destination="Manali", interests=["adventure", "local food"]))
-print(data)  # This will print the structured data returned by the destination_agent function
+if __name__ == "__main__":
+    data = destination_agent(
+        TravelState(destination="Manali", interests=["adventure", "local food"])
+    )
+    print(data)
